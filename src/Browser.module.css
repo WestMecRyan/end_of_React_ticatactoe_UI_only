@@ -1,0 +1,13 @@
+.ProjectNav {
+  display: flex;
+}
+.ProjectNav > ul {
+  display: flex;
+  gap: 10px;
+  font-size: 2rem;
+}
+.ProjectNav > ul > li {
+  list-style: none;
+  font-size: 0.5em
+  /* margin-left: 10px */
+}

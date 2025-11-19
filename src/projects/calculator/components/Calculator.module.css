@@ -1,0 +1,10 @@
+/* ./components/Calculator.css */
+.CoolBorder {
+  border: 2px dashed green;
+}
+.ButtonWrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: lightblue;
+  color: black;
+}
